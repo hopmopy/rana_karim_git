@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bpobx4f8dukm2"]
 
 [ext_resource type="Texture2D" uid="uid://mx2sqgq5g70h" path="res://char/sprite_sheet/REIMU_idle.png" id="1_ojbpw"]
+[ext_resource type="Script" uid="uid://drjrtdf4ofhiy" path="res://char/reimu/character_body_2d.gd" id="1_q53d4"]
 [ext_resource type="Texture2D" uid="uid://cyud27vnm58xj" path="res://char/sprite_sheet/reimu_run.png" id="2_q53d4"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_yosoi"]
@@ -66,9 +67,10 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w0vbi"]
-size = Vector2(33, 55)
+size = Vector2(33, 33)
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1769233868]
+script = ExtResource("1_q53d4")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=65172420]
 texture_filter = 1
@@ -77,5 +79,5 @@ animation = &"idle"
 frame_progress = 0.9057445
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1925566877]
-position = Vector2(-0.5, 1.5)
+position = Vector2(-0.5, 12.5)
 shape = SubResource("RectangleShape2D_w0vbi")
