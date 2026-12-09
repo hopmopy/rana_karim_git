@@ -65,6 +65,9 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w0vbi"]
+size = Vector2(33, 55)
+
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1769233868]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=65172420]
@@ -72,3 +75,7 @@ texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_w0vbi")
 animation = &"idle"
 frame_progress = 0.9057445
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1925566877]
+position = Vector2(-0.5, 1.5)
+shape = SubResource("RectangleShape2D_w0vbi")
