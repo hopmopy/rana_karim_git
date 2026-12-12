@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://byolvlwr1bngf"]
+
+[ext_resource type="Script" uid="uid://dt3f4vms6yat1" path="res://touhou_rumble.gd" id="1_gds4p"]
+[ext_resource type="PackedScene" uid="uid://buphk5soocxtx" path="res://reimu.tscn" id="2_vq3ya"]
+
+[node name="jeux" type="Node2D" unique_id=360522501]
+script = ExtResource("1_gds4p")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1262022940]
+offset_left = 1.0
+offset_top = 4.0
+offset_right = 1151.0
+offset_bottom = 646.0
+
+[node name="reimu" parent="." unique_id=1769233868 instance=ExtResource("2_vq3ya")]
+position = Vector2(567, 304)

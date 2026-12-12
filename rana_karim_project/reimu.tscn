@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://buphk5soocxtx"]
+
+[ext_resource type="Script" uid="uid://lgxyy5lsmnn" path="res://char/reimu/reimu.gd" id="1_2fpi7"]
+[ext_resource type="Texture2D" uid="uid://mx2sqgq5g70h" path="res://char/sprite_sheet/REIMU_idle.png" id="2_8grua"]
+[ext_resource type="Texture2D" uid="uid://cyud27vnm58xj" path="res://char/sprite_sheet/reimu_run.png" id="3_kep5m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yosoi"]
+atlas = ExtResource("2_8grua")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ml0gp"]
+atlas = ExtResource("2_8grua")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qajsm"]
+atlas = ExtResource("2_8grua")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ml30j"]
+atlas = ExtResource("3_kep5m")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uf1xc"]
+atlas = ExtResource("3_kep5m")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8pcq4"]
+atlas = ExtResource("3_kep5m")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v7q60"]
+atlas = ExtResource("3_kep5m")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w0vbi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yosoi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ml0gp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qajsm")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ml30j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uf1xc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8pcq4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v7q60")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w0vbi"]
+size = Vector2(33, 33)
+
+[node name="reimu" type="CharacterBody2D" unique_id=1769233868]
+script = ExtResource("1_2fpi7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=65172420]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_w0vbi")
+animation = &"idle"
+frame_progress = 0.9057445
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1925566877]
+position = Vector2(-0.5, 12.5)
+shape = SubResource("RectangleShape2D_w0vbi")
