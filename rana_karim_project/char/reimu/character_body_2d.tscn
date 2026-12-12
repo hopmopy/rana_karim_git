@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bpobx4f8dukm2"]
 
 [ext_resource type="Texture2D" uid="uid://mx2sqgq5g70h" path="res://char/sprite_sheet/REIMU_idle.png" id="1_ojbpw"]
-[ext_resource type="Script" uid="uid://drjrtdf4ofhiy" path="res://char/reimu/character_body_2d.gd" id="1_q53d4"]
+[ext_resource type="Script" uid="uid://lgxyy5lsmnn" path="res://char/reimu/reimu.gd" id="1_q53d4"]
 [ext_resource type="Texture2D" uid="uid://cyud27vnm58xj" path="res://char/sprite_sheet/reimu_run.png" id="2_q53d4"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_yosoi"]

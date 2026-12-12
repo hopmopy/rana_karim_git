@@ -1,10 +1,8 @@
-extends CharacterBody2D
-
+extends Character
 @onready var sprite = $AnimatedSprite2D
 
 func _physics_process(delta: float) -> void:
-	var direction = Input.get_vector("bouger_gauche", "bouger_droite", "bouger_devant", "bouger_bas")
-	velocity = direction * 300
+	move_character()
 	move_and_slide()
 	if direction.length() > 0:
 		sprite.play("run")
