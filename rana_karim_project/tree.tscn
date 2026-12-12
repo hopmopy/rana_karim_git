@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b6c075umklosj"]
+
+[ext_resource type="Script" uid="uid://h77bhk82ubnx" path="res://static_body_2d.gd" id="1_gvmkm"]
+[ext_resource type="Texture2D" uid="uid://bugxs0qkemhle" path="res://trees/tree_shadow.png" id="2_d2g23"]
+[ext_resource type="Texture2D" uid="uid://djx5vhunhxhvm" path="res://trees/tree.png" id="3_44ud8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_w0vbi"]
+radius = 24.351591
+
+[node name="Tree_body" type="StaticBody2D" unique_id=1529811699]
+script = ExtResource("1_gvmkm")
+
+[node name="TreeShadow" type="Sprite2D" parent="." unique_id=1196197248]
+position = Vector2(-2, 67)
+scale = Vector2(0.88095236, 1)
+texture = ExtResource("2_d2g23")
+
+[node name="Tree" type="Sprite2D" parent="." unique_id=1510122656]
+position = Vector2(4, -46)
+texture = ExtResource("3_44ud8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2099992574]
+position = Vector2(1, -2)
+shape = SubResource("CircleShape2D_w0vbi")
