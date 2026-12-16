@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dl4yyhwghs8j4"]
+
+[ext_resource type="Script" uid="uid://dcqjtdccoy3q7" path="res://fairyred.gd" id="1_8q33o"]
+[ext_resource type="Texture2D" uid="uid://b86v81ydt0n3w" path="res://characters/enemies/fairyred.png" id="2_2w4p1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8q33o"]
+radius = 17.029387
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=616581702]
+script = ExtResource("1_8q33o")
+
+[node name="Fairyred" type="Sprite2D" parent="." unique_id=345671533]
+texture_filter = 1
+position = Vector2(1, 1)
+scale = Vector2(0.71875, 0.71875)
+texture = ExtResource("2_2w4p1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1347835037]
+position = Vector2(1.71875, 0.28125)
+scale = Vector2(0.503125, 0.503125)
+shape = SubResource("CircleShape2D_8q33o")
+disabled = true
