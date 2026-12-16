@@ -72,7 +72,7 @@ size = Vector2(33, 33)
 [node name="reimu" type="CharacterBody2D" unique_id=1769233868]
 script = ExtResource("1_2fpi7")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=65172420]
+[node name="reimusprite" type="AnimatedSprite2D" parent="." unique_id=65172420]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_w0vbi")
 animation = &"idle"

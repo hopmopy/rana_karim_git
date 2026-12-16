@@ -3,6 +3,12 @@ class_name Enemy
 
 @onready var player = get_node("/root/jeux/reimu")
 
+@export var degats: int = 5
+@export var healthenemy: int = 100
+
+func _ready() -> void:
+	z_index = 2;
+
 func _physics_process(delta: float) -> void:
 	var direction = global_position.direction_to(player.global_position)
 	velocity = direction * 100

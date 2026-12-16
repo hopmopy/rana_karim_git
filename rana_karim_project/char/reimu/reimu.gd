@@ -1,5 +1,7 @@
 extends Character
-@onready var sprite = $AnimatedSprite2D
+@onready var sprite = $reimusprite
+
+@export var degats: int = 50
 
 func _physics_process(delta: float) -> void:
 	bouger()

@@ -10,10 +10,9 @@ y_sort_enabled = true
 script = ExtResource("1_gds4p")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1262022940]
-offset_left = 1.0
-offset_top = 4.0
-offset_right = 1151.0
-offset_bottom = 646.0
+offset_top = -1.0
+offset_right = 1150.0
+offset_bottom = 641.0
 
 [node name="reimu" parent="." unique_id=1769233868 instance=ExtResource("2_vq3ya")]
 position = Vector2(567, 304)
