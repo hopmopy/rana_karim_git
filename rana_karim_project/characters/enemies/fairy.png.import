@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://45b4rwunpa3d"
-path="res://.godot/imported/slime_body_hurt.png-3f38b75e5ebee1f99a984b348a7e7f8b.ctex"
+uid="uid://c4g1pmk8f35at"
+path="res://.godot/imported/fairy.png-b45157bc5fd5880d77ea13711742c7e1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://characters/slime/slime_body_hurt.png"
-dest_files=["res://.godot/imported/slime_body_hurt.png-3f38b75e5ebee1f99a984b348a7e7f8b.ctex"]
+source_file="res://characters/enemies/fairy.png"
+dest_files=["res://.godot/imported/fairy.png-b45157bc5fd5880d77ea13711742c7e1.ctex"]
 
 [params]
 

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dt3f4vms6yat1" path="res://touhou_rumble.gd" id="1_gds4p"]
 [ext_resource type="PackedScene" uid="uid://buphk5soocxtx" path="res://reimu.tscn" id="2_vq3ya"]
 [ext_resource type="PackedScene" uid="uid://b6c075umklosj" path="res://tree.tscn" id="3_vq3ya"]
+[ext_resource type="PackedScene" uid="uid://pn0520qw157q" path="res://fairy.tscn" id="4_ug0qv"]
 
 [node name="jeux" type="Node2D" unique_id=360522501]
 y_sort_enabled = true
@@ -31,3 +32,6 @@ position = Vector2(369, 453)
 
 [node name="Tree_body5" parent="." unique_id=1851269649 instance=ExtResource("3_vq3ya")]
 position = Vector2(502, 57)
+
+[node name="fairy" parent="." unique_id=1912024644 instance=ExtResource("4_ug0qv")]
+position = Vector2(732, 182)
