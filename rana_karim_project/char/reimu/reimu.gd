@@ -16,8 +16,11 @@ func _physics_process(delta: float) -> void:
 
 func _ready():
 	$hitboxplayer.area_entered.connect(_on_hitbox_player_area_entered)
+	
 
 func _on_hitbox_player_area_entered(area : Area2D) -> void:
 	if area is hitboxenemy:
 		hp -= area.get_parent().degats
+		if hp < 0: 
+			hp = 0
 		print(hp)

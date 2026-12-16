@@ -87,6 +87,7 @@ position = Vector2(-0.5, 12.5)
 shape = SubResource("RectangleShape2D_w0vbi")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=765765562]
+zoom = Vector2(1.49, 1.49)
 
 [node name="hitboxplayer" type="Area2D" parent="." unique_id=1272625933]
 script = ExtResource("4_8grua")
