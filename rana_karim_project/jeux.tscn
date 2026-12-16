@@ -36,5 +36,5 @@ position = Vector2(502, 57)
 [node name="fairy" parent="." unique_id=1912024644 instance=ExtResource("4_ug0qv")]
 position = Vector2(732, 182)
 
-[node name="CharacterBody2D" parent="." unique_id=616581702 instance=ExtResource("5_pjyst")]
-position = Vector2(661, 148)
+[node name="fairyred" parent="." unique_id=616581702 instance=ExtResource("5_pjyst")]
+position = Vector2(634, 158)

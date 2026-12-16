@@ -13,3 +13,11 @@ func _physics_process(delta: float) -> void:
 		sprite.flip_h = true
 	if Input.is_action_pressed("bouger_gauche"):
 		sprite.flip_h = false
+
+func _ready():
+	$hitboxplayer.area_entered.connect(_on_hitbox_player_area_entered)
+
+func _on_hitbox_player_area_entered(area : Area2D) -> void:
+	if area is hitboxenemy:
+		hp -= area.get_parent().degats
+		print(hp)

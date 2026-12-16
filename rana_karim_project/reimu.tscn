@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://lgxyy5lsmnn" path="res://char/reimu/reimu.gd" id="1_2fpi7"]
 [ext_resource type="Texture2D" uid="uid://mx2sqgq5g70h" path="res://char/sprite_sheet/REIMU_idle.png" id="2_8grua"]
 [ext_resource type="Texture2D" uid="uid://cyud27vnm58xj" path="res://char/sprite_sheet/reimu_run.png" id="3_kep5m"]
+[ext_resource type="Script" uid="uid://b8jvrttlyowih" path="res://hitbox.gd" id="4_8grua"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_yosoi"]
 atlas = ExtResource("2_8grua")
@@ -69,6 +70,9 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w0vbi"]
 size = Vector2(33, 33)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gxym0"]
+size = Vector2(33, 33)
+
 [node name="reimu" type="CharacterBody2D" unique_id=1769233868]
 script = ExtResource("1_2fpi7")
 
@@ -83,3 +87,10 @@ position = Vector2(-0.5, 12.5)
 shape = SubResource("RectangleShape2D_w0vbi")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=765765562]
+
+[node name="hitboxplayer" type="Area2D" parent="." unique_id=1272625933]
+script = ExtResource("4_8grua")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitboxplayer" unique_id=329726446]
+position = Vector2(-0.5, 12.5)
+shape = SubResource("RectangleShape2D_gxym0")

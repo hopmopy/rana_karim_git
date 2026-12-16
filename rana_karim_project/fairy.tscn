@@ -2,9 +2,13 @@
 
 [ext_resource type="Script" uid="uid://dg2i16yvcph2o" path="res://fairy.gd" id="1_bwnlq"]
 [ext_resource type="Texture2D" uid="uid://c4g1pmk8f35at" path="res://characters/enemies/fairy.png" id="2_1xv88"]
+[ext_resource type="Script" uid="uid://dpdk7jy8xeyh4" path="res://hurtbox.gd" id="3_8o0ww"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_w0vbi"]
 radius = 17.029387
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gxym0"]
+radius = 12.857142
 
 [node name="fairy" type="CharacterBody2D" unique_id=1912024644]
 scale = Vector2(0.7, 0.7)
@@ -20,3 +24,10 @@ position = Vector2(1, -1)
 scale = Vector2(0.7, 0.7)
 shape = SubResource("CircleShape2D_w0vbi")
 disabled = true
+
+[node name="hitboxenemy" type="Area2D" parent="." unique_id=1709698542]
+script = ExtResource("3_8o0ww")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitboxenemy" unique_id=449227876]
+position = Vector2(0, -1.4285713)
+shape = SubResource("CircleShape2D_gxym0")
