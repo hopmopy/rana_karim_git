@@ -17,7 +17,9 @@ func _physics_process(delta: float) -> void:
 
 func _ready():
 	$hitboxplayer.area_entered.connect(_on_hitbox_player_area_entered)
-	
+
+func start(pos):
+	position = pos
 
 func _on_hitbox_player_area_entered(area : Area2D) -> void:
 	if area is hitboxenemy:

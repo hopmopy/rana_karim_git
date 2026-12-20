@@ -6,9 +6,16 @@
 [ext_resource type="PackedScene" uid="uid://pn0520qw157q" path="res://fairy.tscn" id="4_ug0qv"]
 [ext_resource type="PackedScene" uid="uid://dl4yyhwghs8j4" path="res://fairyred.tscn" id="5_pjyst"]
 
+[sub_resource type="Curve2D" id="Curve2D_pjyst"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 35, 39, 0, 0, 0, 0, 44, 586, 0, 0, 0, 0, 1091, 607, 0, 0, 0, 0, 1077, 57, 0, 0, 0, 0, 35, 43)
+}
+point_count = 5
+
 [node name="jeux" type="Node2D" unique_id=360522501]
 y_sort_enabled = true
 script = ExtResource("1_gds4p")
+enemy_scene = Array[PackedScene]([ExtResource("4_ug0qv"), ExtResource("5_pjyst")])
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1262022940]
 offset_top = -1.0
@@ -16,28 +23,45 @@ offset_right = 1150.0
 offset_bottom = 641.0
 
 [node name="reimu" parent="." unique_id=1769233868 instance=ExtResource("2_vq3ya")]
+z_index = 1
 position = Vector2(567, 304)
 
+[node name="mobpath" type="Path2D" parent="reimu" unique_id=676115892]
+position = Vector2(-567, -304)
+curve = SubResource("Curve2D_pjyst")
+
+[node name="mobspawn" type="PathFollow2D" parent="reimu/mobpath" unique_id=838342393]
+position = Vector2(35, 39)
+rotation = 1.5543444
+
 [node name="Tree_body" parent="." unique_id=1529811699 instance=ExtResource("3_vq3ya")]
+z_index = 1
 position = Vector2(283, 209)
 
 [node name="Tree_body2" parent="." unique_id=1648222464 instance=ExtResource("3_vq3ya")]
+z_index = 1
 position = Vector2(950, 153)
 
 [node name="Tree_body3" parent="." unique_id=49434480 instance=ExtResource("3_vq3ya")]
+z_index = 1
 position = Vector2(820, 415)
 
 [node name="Tree_body4" parent="." unique_id=405686180 instance=ExtResource("3_vq3ya")]
+z_index = 1
 position = Vector2(369, 453)
 
 [node name="Tree_body5" parent="." unique_id=1851269649 instance=ExtResource("3_vq3ya")]
+z_index = 1
 position = Vector2(502, 57)
 
-[node name="fairy" parent="." unique_id=1912024644 instance=ExtResource("4_ug0qv")]
-position = Vector2(732, 182)
+[node name="mobtimer" type="Timer" parent="." unique_id=1365083564]
+wait_time = 0.5
 
-[node name="fairyred" parent="." unique_id=616581702 instance=ExtResource("5_pjyst")]
-position = Vector2(634, 158)
+[node name="scoretimer" type="Timer" parent="." unique_id=473571046]
+
+[node name="starttimer" type="Timer" parent="." unique_id=1665571211]
+wait_time = 2.0
+one_shot = true
 
 [node name="gameover" type="CanvasLayer" parent="." unique_id=1766891987]
 visible = false
@@ -56,3 +80,7 @@ offset_bottom = 340.0
 theme_override_font_sizes/font_size = 70
 text = "GAME OVER"
 horizontal_alignment = 1
+
+[connection signal="timeout" from="mobtimer" to="." method="_on_mobtimer_timeout"]
+[connection signal="timeout" from="scoretimer" to="." method="_on_scoretimer_timeout"]
+[connection signal="timeout" from="starttimer" to="." method="_on_starttimer_timeout"]
