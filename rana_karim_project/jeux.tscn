@@ -38,3 +38,21 @@ position = Vector2(732, 182)
 
 [node name="fairyred" parent="." unique_id=616581702 instance=ExtResource("5_pjyst")]
 position = Vector2(634, 158)
+
+[node name="gameover" type="CanvasLayer" parent="." unique_id=1766891987]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="gameover" unique_id=196698080]
+offset_right = 1155.0
+offset_bottom = 639.0
+color = Color(0, 0, 0, 0.41960785)
+
+[node name="Label" type="Label" parent="gameover/ColorRect" unique_id=641339639]
+layout_mode = 0
+offset_left = 371.0
+offset_top = 243.0
+offset_right = 773.0
+offset_bottom = 340.0
+theme_override_font_sizes/font_size = 70
+text = "GAME OVER"
+horizontal_alignment = 1

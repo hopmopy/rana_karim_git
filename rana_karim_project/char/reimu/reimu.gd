@@ -1,5 +1,6 @@
 extends Character
 @onready var sprite = $reimusprite
+@onready var sceneprincipal = get_node("..")
 
 @export var degats: int = 50
 
@@ -23,4 +24,5 @@ func _on_hitbox_player_area_entered(area : Area2D) -> void:
 		hp -= area.get_parent().degats
 		if hp < 0: 
 			hp = 0
+			sceneprincipal.gameoverfunc()
 		print(hp)
