@@ -18,9 +18,10 @@ script = ExtResource("1_gds4p")
 enemy_scene = Array[PackedScene]([ExtResource("4_ug0qv"), ExtResource("5_pjyst")])
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1262022940]
-offset_top = -1.0
-offset_right = 1150.0
-offset_bottom = 641.0
+offset_left = -1263.4011
+offset_top = -794.0
+offset_right = 2567.2466
+offset_bottom = 1483.0
 
 [node name="reimu" parent="." unique_id=1769233868 instance=ExtResource("2_vq3ya")]
 z_index = 1
@@ -40,19 +41,67 @@ position = Vector2(283, 209)
 
 [node name="Tree_body2" parent="." unique_id=1648222464 instance=ExtResource("3_vq3ya")]
 z_index = 1
-position = Vector2(950, 153)
+position = Vector2(1748, -465)
+
+[node name="Tree_body14" parent="." unique_id=1952157854 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(2087, 71)
+
+[node name="Tree_body15" parent="." unique_id=831532186 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1776, 101)
+
+[node name="Tree_body16" parent="." unique_id=1383397209 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1762, -182)
 
 [node name="Tree_body3" parent="." unique_id=49434480 instance=ExtResource("3_vq3ya")]
 z_index = 1
 position = Vector2(820, 415)
 
+[node name="Tree_body6" parent="." unique_id=272345447 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(-350, 138)
+
+[node name="Tree_body7" parent="." unique_id=388237853 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(-932, 1001)
+
+[node name="Tree_body17" parent="." unique_id=437711795 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(-897, -11)
+
+[node name="Tree_body8" parent="." unique_id=1403585461 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(-142, 989)
+
+[node name="Tree_body9" parent="." unique_id=556496366 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1737, 1098)
+
+[node name="Tree_body10" parent="." unique_id=154556020 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1401, -88)
+
+[node name="Tree_body11" parent="." unique_id=1117170908 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(-800, -545)
+
+[node name="Tree_body12" parent="." unique_id=805709886 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(842, 1157)
+
+[node name="Tree_body13" parent="." unique_id=254138207 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1503, 406)
+
 [node name="Tree_body4" parent="." unique_id=405686180 instance=ExtResource("3_vq3ya")]
 z_index = 1
-position = Vector2(369, 453)
+position = Vector2(632, 867)
 
 [node name="Tree_body5" parent="." unique_id=1851269649 instance=ExtResource("3_vq3ya")]
 z_index = 1
-position = Vector2(502, 57)
+position = Vector2(494, -306)
 
 [node name="mobtimer" type="Timer" parent="." unique_id=1365083564]
 wait_time = 0.5
