@@ -1,13 +1,19 @@
 extends Node2D
 
 @onready var gameover = $gameover
+@onready var gamewon = $gamewon
 @export var enemy_scene: Array[PackedScene]
+@onready var timerlabel = $UI/tempsrestant
 var score
 var mob_amount = 1
 var compteur = 0
 
 func _ready():
 	new_game()
+	$reimu.position = Vector2(576, 324)
+
+func _process(delta):
+	timerlabel.text = str(int($gametimer.time_left))
 
 func gameoverfunc():
 	gameover.visible = true
@@ -18,6 +24,13 @@ func gameoverfunc():
 func new_game():
 	score = 0
 	$starttimer.start()
+	$gametimer.start()
+
+func gamewonfunc():
+	gamewon.visible = true
+	get_tree().paused = true
+	$scoretimer.stop()
+	$mobtimer.stop()
 
 
 func _on_mobtimer_timeout() -> void:
@@ -39,3 +52,7 @@ func _on_scoretimer_timeout() -> void:
 func _on_starttimer_timeout() -> void:
 	$mobtimer.start()
 	$scoretimer.start()
+
+
+func _on_gametimer_timeout() -> void:
+	gamewonfunc()
