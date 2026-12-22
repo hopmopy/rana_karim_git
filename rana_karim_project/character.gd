@@ -2,6 +2,7 @@ extends CharacterBody2D
 class_name Character
 
 @export var speed = 300
+@export var maxhp = 100
 @export var hp = 100
 
 func bouger():

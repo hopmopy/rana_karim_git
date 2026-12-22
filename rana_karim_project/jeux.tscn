@@ -29,10 +29,10 @@ script = ExtResource("1_gds4p")
 enemy_scene = Array[PackedScene]([ExtResource("4_ug0qv"), ExtResource("5_pjyst")])
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1262022940]
-offset_left = -1263.4011
-offset_top = -794.0
-offset_right = 2567.2466
-offset_bottom = 1483.0
+offset_left = -1227.0
+offset_top = -770.0
+offset_right = 2603.6477
+offset_bottom = 1507.0
 
 [node name="reimu" parent="." unique_id=1769233868 instance=ExtResource("2_vq3ya")]
 z_index = 1
@@ -198,6 +198,12 @@ offset_right = 643.0
 offset_bottom = 81.0
 text = "300"
 horizontal_alignment = 1
+
+[node name="hp" type="ProgressBar" parent="UI" unique_id=1810030590]
+modulate = Color(0, 1, 0.18039216, 1)
+offset_right = 218.0
+offset_bottom = 27.0
+fill_mode = 1
 
 [connection signal="timeout" from="mobtimer" to="." method="_on_mobtimer_timeout"]
 [connection signal="timeout" from="scoretimer" to="." method="_on_scoretimer_timeout"]

@@ -17,9 +17,14 @@ func _physics_process(delta: float) -> void:
 
 func _ready():
 	$hitboxplayer.area_entered.connect(_on_hitbox_player_area_entered)
+	hpchange()
 
 func start(pos):
 	position = pos
+
+func hpchange():
+	sceneprincipal.get_node("UI/hp").max_value = maxhp
+	sceneprincipal.get_node("UI/hp").value = hp
 
 func _on_hitbox_player_area_entered(area : Area2D) -> void:
 	if area is hitboxenemy:
@@ -28,3 +33,4 @@ func _on_hitbox_player_area_entered(area : Area2D) -> void:
 			hp = 0
 			sceneprincipal.gameoverfunc()
 		print(hp)
+		hpchange()

@@ -1,6 +1,5 @@
 extends Enemy
 
 func _ready() -> void:
-	healthenemy = 150
-	degats = 10
+	degats = 5
 	speed = 150
