@@ -1,0 +1,216 @@
+[gd_scene format=3 uid="uid://byolvlwr1bngf"]
+
+[ext_resource type="Script" uid="uid://dt3f4vms6yat1" path="res://touhou_rumble.gd" id="1_gds4p"]
+[ext_resource type="PackedScene" uid="uid://buphk5soocxtx" path="res://reimu.tscn" id="2_vq3ya"]
+[ext_resource type="PackedScene" uid="uid://b6c075umklosj" path="res://tree.tscn" id="3_vq3ya"]
+[ext_resource type="PackedScene" uid="uid://pn0520qw157q" path="res://fairy.tscn" id="4_ug0qv"]
+[ext_resource type="PackedScene" uid="uid://dl4yyhwghs8j4" path="res://fairyred.tscn" id="5_pjyst"]
+
+[sub_resource type="Curve2D" id="Curve2D_pjyst"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 35, 39, 0, 0, 0, 0, 44, 586, 0, 0, 0, 0, 1091, 607, 0, 0, 0, 0, 1077, 57, 0, 0, 0, 0, 35, 43)
+}
+point_count = 5
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_pjyst"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_aepv3"]
+normal = Vector2(1, 0)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_jskjj"]
+normal = Vector2(0, 1)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_oau1t"]
+normal = Vector2(-1, 0)
+
+[node name="jeux" type="Node2D" unique_id=360522501]
+y_sort_enabled = true
+script = ExtResource("1_gds4p")
+enemy_scene = Array[PackedScene]([ExtResource("4_ug0qv"), ExtResource("5_pjyst")])
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1262022940]
+offset_left = -1227.0
+offset_top = -770.0
+offset_right = 2603.6477
+offset_bottom = 1507.0
+
+[node name="reimu" parent="." unique_id=1769233868 instance=ExtResource("2_vq3ya")]
+z_index = 1
+position = Vector2(567, 304)
+speed = null
+maxhp = null
+hp = null
+
+[node name="mobpath" type="Path2D" parent="reimu" unique_id=676115892]
+position = Vector2(-567, -304)
+curve = SubResource("Curve2D_pjyst")
+
+[node name="mobspawn" type="PathFollow2D" parent="reimu/mobpath" unique_id=838342393]
+position = Vector2(35, 39)
+rotation = 1.5543444
+
+[node name="Tree_body" parent="." unique_id=1529811699 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(283, 209)
+
+[node name="Tree_body2" parent="." unique_id=1648222464 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1748, -465)
+
+[node name="Tree_body14" parent="." unique_id=1952157854 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(2087, 71)
+
+[node name="Tree_body15" parent="." unique_id=831532186 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1776, 101)
+
+[node name="Tree_body16" parent="." unique_id=1383397209 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1762, -182)
+
+[node name="Tree_body3" parent="." unique_id=49434480 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(820, 415)
+
+[node name="Tree_body6" parent="." unique_id=272345447 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(-350, 138)
+
+[node name="Tree_body7" parent="." unique_id=388237853 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(-932, 1001)
+
+[node name="Tree_body17" parent="." unique_id=437711795 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(-897, -11)
+
+[node name="Tree_body8" parent="." unique_id=1403585461 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(-142, 989)
+
+[node name="Tree_body9" parent="." unique_id=556496366 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1737, 1098)
+
+[node name="Tree_body10" parent="." unique_id=154556020 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1401, -88)
+
+[node name="Tree_body11" parent="." unique_id=1117170908 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(-800, -545)
+
+[node name="Tree_body12" parent="." unique_id=805709886 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(842, 1157)
+
+[node name="Tree_body13" parent="." unique_id=254138207 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(1503, 406)
+
+[node name="Tree_body4" parent="." unique_id=405686180 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(632, 867)
+
+[node name="Tree_body5" parent="." unique_id=1851269649 instance=ExtResource("3_vq3ya")]
+z_index = 1
+position = Vector2(494, -306)
+
+[node name="shoottimer" type="Timer" parent="." unique_id=1047777787]
+
+[node name="mobtimer" type="Timer" parent="." unique_id=1365083564]
+wait_time = 0.5
+
+[node name="scoretimer" type="Timer" parent="." unique_id=473571046]
+
+[node name="starttimer" type="Timer" parent="." unique_id=1665571211]
+wait_time = 2.0
+one_shot = true
+
+[node name="gametimer" type="Timer" parent="." unique_id=1637156502]
+wait_time = 300.0
+one_shot = true
+
+[node name="gameover" type="CanvasLayer" parent="." unique_id=1766891987]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="gameover" unique_id=196698080]
+offset_right = 1155.0
+offset_bottom = 658.0
+color = Color(0, 0, 0, 0.41960785)
+
+[node name="Label" type="Label" parent="gameover/ColorRect" unique_id=641339639]
+layout_mode = 0
+offset_left = 371.0
+offset_top = 243.0
+offset_right = 773.0
+offset_bottom = 340.0
+theme_override_font_sizes/font_size = 70
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="gamewon" type="CanvasLayer" parent="." unique_id=1491052365]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="gamewon" unique_id=642447839]
+offset_right = 1155.0
+offset_bottom = 657.0
+color = Color(0, 0, 0, 0.41960785)
+
+[node name="Label" type="Label" parent="gamewon/ColorRect" unique_id=1240653279]
+layout_mode = 0
+offset_left = 371.0
+offset_top = 243.0
+offset_right = 773.0
+offset_bottom = 340.0
+theme_override_font_sizes/font_size = 70
+text = "GAME WON"
+horizontal_alignment = 1
+
+[node name="s" type="StaticBody2D" parent="." unique_id=479383790]
+position = Vector2(0, 1483)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="s" unique_id=1310924365]
+shape = SubResource("WorldBoundaryShape2D_pjyst")
+
+[node name="w" type="StaticBody2D" parent="." unique_id=374225158]
+position = Vector2(-1261, 1480)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="w" unique_id=1488033538]
+shape = SubResource("WorldBoundaryShape2D_aepv3")
+
+[node name="n" type="StaticBody2D" parent="." unique_id=141741042]
+position = Vector2(158, -795)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="n" unique_id=909355240]
+shape = SubResource("WorldBoundaryShape2D_jskjj")
+
+[node name="e" type="StaticBody2D" parent="." unique_id=1379558814]
+position = Vector2(154, 1480)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="e" unique_id=2098321353]
+position = Vector2(2412, 0)
+shape = SubResource("WorldBoundaryShape2D_oau1t")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1264000604]
+
+[node name="tempsrestant" type="Label" parent="UI" unique_id=873860434]
+modulate = Color(0, 0, 0, 1)
+offset_left = 474.0
+offset_top = 15.0
+offset_right = 643.0
+offset_bottom = 81.0
+text = "300"
+horizontal_alignment = 1
+
+[node name="hp" type="ProgressBar" parent="UI" unique_id=1810030590]
+modulate = Color(0, 1, 0.18039216, 1)
+offset_right = 218.0
+offset_bottom = 27.0
+fill_mode = 1
+
+[connection signal="timeout" from="mobtimer" to="." method="_on_mobtimer_timeout"]
+[connection signal="timeout" from="scoretimer" to="." method="_on_scoretimer_timeout"]
+[connection signal="timeout" from="starttimer" to="." method="_on_starttimer_timeout"]
+[connection signal="timeout" from="gametimer" to="." method="_on_gametimer_timeout"]

@@ -1,8 +1,116 @@
 [gd_scene format=3 uid="uid://pn0520qw157q"]
 
 [ext_resource type="Script" uid="uid://dg2i16yvcph2o" path="res://fairy.gd" id="1_bwnlq"]
-[ext_resource type="Texture2D" uid="uid://c4g1pmk8f35at" path="res://characters/enemies/fairy.png" id="2_1xv88"]
+[ext_resource type="Texture2D" uid="uid://t06mq1qk5gy8" path="res://characters/enemies/fairy.png" id="2_1xv88"]
 [ext_resource type="Script" uid="uid://dpdk7jy8xeyh4" path="res://hurtbox.gd" id="3_8o0ww"]
+[ext_resource type="Texture2D" uid="uid://bmmsnxq8j4ucy" path="res://characters/enemies/fairyblanc.png" id="3_t2h5l"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2h5l"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_peqol"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_up6m8"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ay81i"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvi2t"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ar36s"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8f8gp"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0w5h"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3mvoi"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y06f8"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b0a48"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(640, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xqyxc"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(704, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5mxkj"]
+atlas = ExtResource("3_t2h5l")
+region = Rect2(768, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w0vbi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_1xv88")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2h5l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_peqol")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_up6m8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ay81i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvi2t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ar36s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8f8gp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0w5h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3mvoi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y06f8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b0a48")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xqyxc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5mxkj")
+}],
+"loop": 0,
+"name": &"hit",
+"speed": 5.0
+}]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_w0vbi"]
 radius = 17.029387
@@ -11,10 +119,21 @@ radius = 17.029387
 radius = 12.857142
 
 [node name="fairy" type="CharacterBody2D" unique_id=1912024644]
+z_index = 3
 scale = Vector2(0.7, 0.7)
 script = ExtResource("1_bwnlq")
 
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=649324362]
+texture_filter = 1
+scale = Vector2(0.99999994, 0.99999994)
+sprite_frames = SubResource("SpriteFrames_w0vbi")
+animation = &"hit"
+frame = 11
+frame_progress = 0.38572204
+speed_scale = 10.0
+
 [node name="Fairy" type="Sprite2D" parent="." unique_id=973482063]
+visible = false
 texture_filter = 1
 position = Vector2(2, 2)
 texture = ExtResource("2_1xv88")

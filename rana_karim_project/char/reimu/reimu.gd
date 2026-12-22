@@ -1,8 +1,7 @@
 extends Character
 @onready var sprite = $reimusprite
 @onready var sceneprincipal = get_node("..")
-
-@export var degats: int = 50
+@onready var bullet = preload("res://yingyang.tscn")
 
 func _physics_process(delta: float) -> void:
 	bouger()
@@ -14,6 +13,15 @@ func _physics_process(delta: float) -> void:
 		sprite.flip_h = true
 	if Input.is_action_pressed("bouger_gauche"):
 		sprite.flip_h = false
+	if sceneprincipal.get_node("shoottimer").is_stopped():
+		tirer()
+		sceneprincipal.get_node("shoottimer").start()
+
+func tirer():
+	var bullet_temp = bullet.instantiate()
+	add_child(bullet_temp)
+	bullet_temp.global_position = global_position
+	bullet_temp.direction = global_position.direction_to(get_global_mouse_position())
 
 func _ready():
 	$hitboxplayer.area_entered.connect(_on_hitbox_player_area_entered)

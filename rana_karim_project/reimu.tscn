@@ -80,7 +80,6 @@ script = ExtResource("1_2fpi7")
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_w0vbi")
 animation = &"idle"
-frame_progress = 0.9057445
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1925566877]
 position = Vector2(-0.5, 12.5)

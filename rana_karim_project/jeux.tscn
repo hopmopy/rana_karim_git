@@ -34,6 +34,14 @@ offset_top = -770.0
 offset_right = 2603.6477
 offset_bottom = 1507.0
 
+[node name="ColorRect" type="ColorRect" parent="ColorRect" unique_id=783739735]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 3.0
+offset_right = 3838.6477
+offset_bottom = 2280.0
+color = Color(0, 1, 0, 0.22352941)
+
 [node name="reimu" parent="." unique_id=1769233868 instance=ExtResource("2_vq3ya")]
 z_index = 1
 position = Vector2(567, 304)
@@ -113,6 +121,10 @@ position = Vector2(632, 867)
 [node name="Tree_body5" parent="." unique_id=1851269649 instance=ExtResource("3_vq3ya")]
 z_index = 1
 position = Vector2(494, -306)
+
+[node name="shoottimer" type="Timer" parent="." unique_id=1047777787]
+wait_time = 0.586
+one_shot = true
 
 [node name="mobtimer" type="Timer" parent="." unique_id=1365083564]
 wait_time = 0.5
