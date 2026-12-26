@@ -5,30 +5,6 @@
 [ext_resource type="Script" uid="uid://dpdk7jy8xeyh4" path="res://hurtbox.gd" id="3_8o0ww"]
 [ext_resource type="Texture2D" uid="uid://bmmsnxq8j4ucy" path="res://characters/enemies/fairyblanc.png" id="3_t2h5l"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_t2h5l"]
-atlas = ExtResource("3_t2h5l")
-region = Rect2(0, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_peqol"]
-atlas = ExtResource("3_t2h5l")
-region = Rect2(64, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_up6m8"]
-atlas = ExtResource("3_t2h5l")
-region = Rect2(128, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ay81i"]
-atlas = ExtResource("3_t2h5l")
-region = Rect2(192, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_uvi2t"]
-atlas = ExtResource("3_t2h5l")
-region = Rect2(256, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ar36s"]
-atlas = ExtResource("3_t2h5l")
-region = Rect2(320, 0, 64, 64)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_8f8gp"]
 atlas = ExtResource("3_t2h5l")
 region = Rect2(384, 0, 64, 64)
@@ -68,24 +44,6 @@ animations = [{
 "speed": 5.0
 }, {
 "frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_t2h5l")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_peqol")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_up6m8")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ay81i")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_uvi2t")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ar36s")
-}, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_8f8gp")
 }, {
@@ -128,7 +86,7 @@ texture_filter = 1
 scale = Vector2(0.99999994, 0.99999994)
 sprite_frames = SubResource("SpriteFrames_w0vbi")
 animation = &"hit"
-frame = 11
+frame = 6
 frame_progress = 0.38572204
 speed_scale = 10.0
 

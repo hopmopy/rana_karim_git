@@ -2,6 +2,9 @@ extends Character
 @onready var sprite = $reimusprite
 @onready var sceneprincipal = get_node("..")
 @onready var bullet = preload("res://yingyang.tscn")
+@onready var bullet2 = preload("res://amulet.tscn")
+enum tir {yingyang, amulet}
+var tir_type = tir.amulet
 
 func _physics_process(delta: float) -> void:
 	bouger()
@@ -16,9 +19,22 @@ func _physics_process(delta: float) -> void:
 	if sceneprincipal.get_node("shoottimer").is_stopped():
 		tirer()
 		sceneprincipal.get_node("shoottimer").start()
+	if Input.is_action_just_pressed("tir_change"):
+		if tir_type == tir.yingyang:
+			tir_type = tir.amulet
+		else:
+			tir_type = tir.yingyang
 
 func tirer():
 	var bullet_temp = bullet.instantiate()
+	match tir_type:
+		tir.yingyang:
+			bullet_temp = bullet.instantiate()
+			sceneprincipal.get_node("shoottimer").wait_time = 0.5
+	match tir_type:
+		tir.amulet:
+			bullet_temp = bullet2.instantiate()
+			sceneprincipal.get_node("shoottimer").wait_time = 0.2
 	add_child(bullet_temp)
 	bullet_temp.global_position = global_position
 	bullet_temp.direction = global_position.direction_to(get_global_mouse_position())

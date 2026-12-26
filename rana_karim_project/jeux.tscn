@@ -136,7 +136,7 @@ wait_time = 2.0
 one_shot = true
 
 [node name="gametimer" type="Timer" parent="." unique_id=1637156502]
-wait_time = 300.0
+wait_time = 150.0
 one_shot = true
 
 [node name="gameover" type="CanvasLayer" parent="." unique_id=1766891987]
