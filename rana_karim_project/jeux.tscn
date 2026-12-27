@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://b6c075umklosj" path="res://tree.tscn" id="3_vq3ya"]
 [ext_resource type="PackedScene" uid="uid://pn0520qw157q" path="res://fairy.tscn" id="4_ug0qv"]
 [ext_resource type="PackedScene" uid="uid://dl4yyhwghs8j4" path="res://fairyred.tscn" id="5_pjyst"]
+[ext_resource type="AudioStream" uid="uid://t71qc41se4am" path="res://sound/Stage 1 V1.mp3" id="6_aepv3"]
 
 [sub_resource type="Curve2D" id="Curve2D_pjyst"]
 _data = {
@@ -121,6 +122,11 @@ position = Vector2(632, 867)
 [node name="Tree_body5" parent="." unique_id=1851269649 instance=ExtResource("3_vq3ya")]
 z_index = 1
 position = Vector2(494, -306)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1690686653]
+stream = ExtResource("6_aepv3")
+volume_db = -16.723
+autoplay = true
 
 [node name="shoottimer" type="Timer" parent="." unique_id=1047777787]
 wait_time = 0.586
